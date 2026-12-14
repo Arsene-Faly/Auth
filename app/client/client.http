@@ -1,0 +1,22 @@
+### INSCRIPTION
+POST http://127.0.0.1:8000/auth/register
+Content-Type: application/json
+
+{
+    "email": "arsene@gmail1.com",
+    "password": "password123",
+    "confirm_password": "password123"
+}
+
+### CONNEXION
+POST http://127.0.0.1:8000/auth/login
+Content-Type: application/json
+
+{
+    "email": "arsene@gmail.com",
+    "password": "password123"
+}
+
+### UTILISATEUR CONNECTÉ
+GET http://127.0.0.1:8000/auth/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhcnNlbmVAZ21haWwuY29tIiwicm9sZSI6InVzZXIiLCJleHAiOjE3OTcyMzkxMzV9.1ADbnu_Lt3TE9TV3HsqipnNqgdZAmeKOw9v6kZCQUNU
